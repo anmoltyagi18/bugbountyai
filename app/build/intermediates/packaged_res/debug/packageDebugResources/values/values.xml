@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="bounty_border">#FF1E1E1E</color>
+    <color name="bounty_card">#FF111111</color>
+    <color name="bounty_dark">#FF0A0A0A</color>
+    <color name="bounty_gray">#FF888888</color>
+    <color name="bounty_green">#FF00FF41</color>
+    <color name="bounty_green_dim">#FF00AA2A</color>
+    <color name="bounty_surface">#FF151515</color>
+    <color name="critical_red">#FFFF2D55</color>
+    <color name="high_orange">#FFFF6B00</color>
+    <color name="info_blue">#FF007AFF</color>
+    <color name="low_green">#FF34C759</color>
+    <color name="medium_yellow">#FFFFAA00</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="ai_title">AI Analysis</string>
+    <string name="app_name">BountyAI</string>
+    <string name="btn_generate_report">Generate Report</string>
+    <string name="btn_start_recon">Start Recon</string>
+    <string name="btn_upgrade">Upgrade Now</string>
+    <string name="disclaimer">Only scan targets you have explicit written permission to test. Always verify scope before scanning.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="home_title">BountyAI</string>
+    <string name="loading">Loading…</string>
+    <string name="no_results">No results found</string>
+    <string name="pricing_title">Upgrade to Pro</string>
+    <string name="programs_title">Bug Bounty Programs</string>
+    <string name="recon_title">Start Recon</string>
+    <string name="reports_title">My Reports</string>
+    <string name="splash_subtitle">Bug Bounty Research Platform</string>
+    <string name="splash_title">BountyAI</string>
+    <style name="Theme.BountyAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/bounty_dark</item>
+        <item name="android:navigationBarColor">@color/bounty_dark</item>
+        <item name="android:windowBackground">@color/bounty_dark</item>
+    </style>
+</resources>

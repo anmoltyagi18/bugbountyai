@@ -1,0 +1,75 @@
+com.bountyai.app-navigation-common-ktx-2.8.3-0 C:\Users\Asus\.gradle\caches\8.9\transforms\028db07e8e529e9d3b30d8d7a32b2195\transformed\navigation-common-ktx-2.8.3\res
+com.bountyai.app-core-1.13.1-1 C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\res
+com.bountyai.app-ui-tooling-release-2 C:\Users\Asus\.gradle\caches\8.9\transforms\07d1183091d634aa19166322ce68d281\transformed\ui-tooling-release\res
+com.bountyai.app-ui-tooling-preview-release-3 C:\Users\Asus\.gradle\caches\8.9\transforms\07d2aaabf4e999f6a6d859e8669b836f\transformed\ui-tooling-preview-release\res
+com.bountyai.app-runtime-saveable-release-4 C:\Users\Asus\.gradle\caches\8.9\transforms\09916b57180860abd0c8a99de23c863b\transformed\runtime-saveable-release\res
+com.bountyai.app-activity-compose-1.9.3-5 C:\Users\Asus\.gradle\caches\8.9\transforms\0f1d4bb997e0540b550f63eb71927ec6\transformed\activity-compose-1.9.3\res
+com.bountyai.app-datastore-core-release-6 C:\Users\Asus\.gradle\caches\8.9\transforms\13c9a0c3f03b9d995722d2197e16eeb2\transformed\datastore-core-release\res
+com.bountyai.app-runtime-release-7 C:\Users\Asus\.gradle\caches\8.9\transforms\17479fd963cfb7f6300c526ef2d18467\transformed\runtime-release\res
+com.bountyai.app-lifecycle-viewmodel-ktx-2.8.6-8 C:\Users\Asus\.gradle\caches\8.9\transforms\21a0188451ade64dd151d2d8aa60b7f5\transformed\lifecycle-viewmodel-ktx-2.8.6\res
+com.bountyai.app-ui-util-release-9 C:\Users\Asus\.gradle\caches\8.9\transforms\2611b437fbea79d9941e3dfa1d77940c\transformed\ui-util-release\res
+com.bountyai.app-play-services-auth-21.1.0-10 C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\res
+com.bountyai.app-foundation-release-11 C:\Users\Asus\.gradle\caches\8.9\transforms\28d97fe234eb7720621ad812a77d2284\transformed\foundation-release\res
+com.bountyai.app-material3-release-12 C:\Users\Asus\.gradle\caches\8.9\transforms\29043b72b24560b6837aeb1b8f400a22\transformed\material3-release\res
+com.bountyai.app-material-ripple-release-13 C:\Users\Asus\.gradle\caches\8.9\transforms\2cb10fb50736e66bc01139c079229b53\transformed\material-ripple-release\res
+com.bountyai.app-hilt-navigation-compose-1.2.0-14 C:\Users\Asus\.gradle\caches\8.9\transforms\32b6789744178cfd6512ff56b2f48a6b\transformed\hilt-navigation-compose-1.2.0\res
+com.bountyai.app-customview-poolingcontainer-1.0.0-15 C:\Users\Asus\.gradle\caches\8.9\transforms\38de24e445cb2e9755c285f38067157e\transformed\customview-poolingcontainer-1.0.0\res
+com.bountyai.app-android-pdf-viewer-3.2.0-beta.3-16 C:\Users\Asus\.gradle\caches\8.9\transforms\3e29919665517ced28da40cf72bf72a5\transformed\android-pdf-viewer-3.2.0-beta.3\res
+com.bountyai.app-appcompat-resources-1.6.1-17 C:\Users\Asus\.gradle\caches\8.9\transforms\3f56d611707d07ec87b89f07094d6784\transformed\appcompat-resources-1.6.1\res
+com.bountyai.app-emoji2-1.3.0-18 C:\Users\Asus\.gradle\caches\8.9\transforms\420d53765a9687d00739c98e6963e60e\transformed\emoji2-1.3.0\res
+com.bountyai.app-material-release-19 C:\Users\Asus\.gradle\caches\8.9\transforms\42723103e36815fde74908d21322dd53\transformed\material-release\res
+com.bountyai.app-emoji2-views-helper-1.3.0-20 C:\Users\Asus\.gradle\caches\8.9\transforms\4a8b9d3dfe3ee3f97dd8ea2ac2609dc0\transformed\emoji2-views-helper-1.3.0\res
+com.bountyai.app-activity-1.9.3-21 C:\Users\Asus\.gradle\caches\8.9\transforms\50e096a75df6fb4474c132525e02be96\transformed\activity-1.9.3\res
+com.bountyai.app-animation-core-release-22 C:\Users\Asus\.gradle\caches\8.9\transforms\582454be2c1304e943c580612de3d034\transformed\animation-core-release\res
+com.bountyai.app-startup-runtime-1.1.1-23 C:\Users\Asus\.gradle\caches\8.9\transforms\59353ffc60ad84edeb621e6e6432f386\transformed\startup-runtime-1.1.1\res
+com.bountyai.app-lifecycle-process-2.8.6-24 C:\Users\Asus\.gradle\caches\8.9\transforms\5a86fae259517bb93dc77b447e533bf8\transformed\lifecycle-process-2.8.6\res
+com.bountyai.app-ui-text-release-25 C:\Users\Asus\.gradle\caches\8.9\transforms\5d12b66310d93104efcfca6b0f934567\transformed\ui-text-release\res
+com.bountyai.app-ui-graphics-release-26 C:\Users\Asus\.gradle\caches\8.9\transforms\62c1cba3ab3e4e0093dacdbdbda2a7a2\transformed\ui-graphics-release\res
+com.bountyai.app-lifecycle-livedata-core-2.8.6-27 C:\Users\Asus\.gradle\caches\8.9\transforms\62e453ea56298eb60bdbe1aa469fb9fe\transformed\lifecycle-livedata-core-2.8.6\res
+com.bountyai.app-lifecycle-runtime-compose-release-28 C:\Users\Asus\.gradle\caches\8.9\transforms\6785e69462dc3e3010e884c6d9ff342c\transformed\lifecycle-runtime-compose-release\res
+com.bountyai.app-core-1.0.16-29 C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\res
+com.bountyai.app-profileinstaller-1.3.1-30 C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\res
+com.bountyai.app-ui-geometry-release-31 C:\Users\Asus\.gradle\caches\8.9\transforms\724003b1ccde11c37e6cfd8d71adb8c1\transformed\ui-geometry-release\res
+com.bountyai.app-lifecycle-runtime-ktx-release-32 C:\Users\Asus\.gradle\caches\8.9\transforms\7c0daad8b3fc1d3ef8df3859ddfad0c5\transformed\lifecycle-runtime-ktx-release\res
+com.bountyai.app-datastore-release-33 C:\Users\Asus\.gradle\caches\8.9\transforms\7c785d5be071381593bab2ae9b4bb22e\transformed\datastore-release\res
+com.bountyai.app-navigation-runtime-2.8.3-34 C:\Users\Asus\.gradle\caches\8.9\transforms\80602b651a2b5422ea91557e426d64cf\transformed\navigation-runtime-2.8.3\res
+com.bountyai.app-coil-base-2.7.0-35 C:\Users\Asus\.gradle\caches\8.9\transforms\82052bbc83687c76214b4a04efa13e8b\transformed\coil-base-2.7.0\res
+com.bountyai.app-activity-ktx-1.9.3-36 C:\Users\Asus\.gradle\caches\8.9\transforms\82fdcaebb9317bb8d3f0413015896127\transformed\activity-ktx-1.9.3\res
+com.bountyai.app-play-services-wallet-18.1.3-37 C:\Users\Asus\.gradle\caches\8.9\transforms\85db1caa4862908bcefb5789c681a174\transformed\play-services-wallet-18.1.3\res
+com.bountyai.app-core-splashscreen-1.0.1-38 C:\Users\Asus\.gradle\caches\8.9\transforms\8615606639197b02882f1fe251c4a386\transformed\core-splashscreen-1.0.1\res
+com.bountyai.app-ui-tooling-data-release-39 C:\Users\Asus\.gradle\caches\8.9\transforms\874d7fa96204dc3d035f23063e07575e\transformed\ui-tooling-data-release\res
+com.bountyai.app-appcompat-1.6.1-40 C:\Users\Asus\.gradle\caches\8.9\transforms\89637a8c3ffb8ac18b97c5cf1be56dc5\transformed\appcompat-1.6.1\res
+com.bountyai.app-standard-core-1.7.15-41 C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\res
+com.bountyai.app-savedstate-1.2.1-42 C:\Users\Asus\.gradle\caches\8.9\transforms\9275c3b825b2c5372f94c64d7d5e12f5\transformed\savedstate-1.2.1\res
+com.bountyai.app-material-icons-extended-release-43 C:\Users\Asus\.gradle\caches\8.9\transforms\a4fe5024e4fcdad312ab4504fac0553a\transformed\material-icons-extended-release\res
+com.bountyai.app-core-ktx-1.13.1-44 C:\Users\Asus\.gradle\caches\8.9\transforms\a75dab0bf384b280db3b7dca2e389da7\transformed\core-ktx-1.13.1\res
+com.bountyai.app-play-services-maps-17.0.0-45 C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\res
+com.bountyai.app-lifecycle-runtime-release-46 C:\Users\Asus\.gradle\caches\8.9\transforms\afe9ce344f13c456781345368942c8e1\transformed\lifecycle-runtime-release\res
+com.bountyai.app-ui-unit-release-47 C:\Users\Asus\.gradle\caches\8.9\transforms\b3a9b8c6c9eb2d253b33ff61f47a15fc\transformed\ui-unit-release\res
+com.bountyai.app-graphics-path-1.0.1-48 C:\Users\Asus\.gradle\caches\8.9\transforms\c9d68624f5185bf5b47a879041924d9d\transformed\graphics-path-1.0.1\res
+com.bountyai.app-animation-release-49 C:\Users\Asus\.gradle\caches\8.9\transforms\cb953e2805f2514de4416ca7b1ee112f\transformed\animation-release\res
+com.bountyai.app-fragment-1.5.7-50 C:\Users\Asus\.gradle\caches\8.9\transforms\d3cd50b2acb94bf3544760edba7f32fd\transformed\fragment-1.5.7\res
+com.bountyai.app-annotation-experimental-1.4.1-51 C:\Users\Asus\.gradle\caches\8.9\transforms\d8a0255db5e4ce60c3c2dd5560035c7f\transformed\annotation-experimental-1.4.1\res
+com.bountyai.app-lifecycle-viewmodel-release-52 C:\Users\Asus\.gradle\caches\8.9\transforms\dacb503cb5b55e32ca077d15201b6443\transformed\lifecycle-viewmodel-release\res
+com.bountyai.app-navigation-compose-2.8.3-53 C:\Users\Asus\.gradle\caches\8.9\transforms\daf9fb93b21093b70d96fdb16d678320\transformed\navigation-compose-2.8.3\res
+com.bountyai.app-play-services-base-18.3.0-54 C:\Users\Asus\.gradle\caches\8.9\transforms\db133356216ad2783a29300f0414ab01\transformed\play-services-base-18.3.0\res
+com.bountyai.app-core-runtime-2.2.0-55 C:\Users\Asus\.gradle\caches\8.9\transforms\df6f9028751ec53e8156f68c4ab22c6b\transformed\core-runtime-2.2.0\res
+com.bountyai.app-lottie-6.5.2-56 C:\Users\Asus\.gradle\caches\8.9\transforms\e3cdf2aaf4ece2c1b6c351b4f639ef2f\transformed\lottie-6.5.2\res
+com.bountyai.app-foundation-layout-release-57 C:\Users\Asus\.gradle\caches\8.9\transforms\e80f8d9807cff365af49b418a321ffa3\transformed\foundation-layout-release\res
+com.bountyai.app-savedstate-ktx-1.2.1-58 C:\Users\Asus\.gradle\caches\8.9\transforms\e8e567a405da438df75491cec9fb4a50\transformed\savedstate-ktx-1.2.1\res
+com.bountyai.app-ui-release-59 C:\Users\Asus\.gradle\caches\8.9\transforms\e937d0a8932c97790477ab3c9aa96dc9\transformed\ui-release\res
+com.bountyai.app-hilt-navigation-1.2.0-60 C:\Users\Asus\.gradle\caches\8.9\transforms\eb5376415a6a50cf5d1d98807bc50a7f\transformed\hilt-navigation-1.2.0\res
+com.bountyai.app-play-services-basement-18.3.0-61 C:\Users\Asus\.gradle\caches\8.9\transforms\ee6ceb02514dff164eb5d401b601f583\transformed\play-services-basement-18.3.0\res
+com.bountyai.app-navigation-runtime-ktx-2.8.3-62 C:\Users\Asus\.gradle\caches\8.9\transforms\eecf1c03c19b2d589e341f39c0c063b3\transformed\navigation-runtime-ktx-2.8.3\res
+com.bountyai.app-material-icons-core-release-63 C:\Users\Asus\.gradle\caches\8.9\transforms\f0475abeca051cf6aa5c2e4edb63a296\transformed\material-icons-core-release\res
+com.bountyai.app-navigation-common-2.8.3-64 C:\Users\Asus\.gradle\caches\8.9\transforms\f2478e59e09ca650129f59ec36f72979\transformed\navigation-common-2.8.3\res
+com.bountyai.app-lifecycle-viewmodel-compose-release-65 C:\Users\Asus\.gradle\caches\8.9\transforms\f9c0b5bfdbb230164e1af7e9154cd96f\transformed\lifecycle-viewmodel-compose-release\res
+com.bountyai.app-datastore-preferences-release-66 C:\Users\Asus\.gradle\caches\8.9\transforms\f9cc4322282fa0192ed7a18a9a3fcdab\transformed\datastore-preferences-release\res
+com.bountyai.app-lifecycle-viewmodel-savedstate-2.8.6-67 C:\Users\Asus\.gradle\caches\8.9\transforms\fa2d8e8c84bd66978afaa9255175874d\transformed\lifecycle-viewmodel-savedstate-2.8.6\res
+com.bountyai.app-pngs-68 C:\Users\Asus\Desktop\bug bounty\app\build\generated\res\pngs\debug
+com.bountyai.app-resValues-69 C:\Users\Asus\Desktop\bug bounty\app\build\generated\res\resValues\debug
+com.bountyai.app-packageDebugResources-70 C:\Users\Asus\Desktop\bug bounty\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.bountyai.app-packageDebugResources-71 C:\Users\Asus\Desktop\bug bounty\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.bountyai.app-debug-72 C:\Users\Asus\Desktop\bug bounty\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.bountyai.app-debug-73 C:\Users\Asus\Desktop\bug bounty\app\src\debug\res
+com.bountyai.app-main-74 C:\Users\Asus\Desktop\bug bounty\app\src\main\res

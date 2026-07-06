@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bounty_green">#FF00FF41</color>
+    <color name="bounty_green_dim">#FF00AA2A</color>
+    <color name="bounty_dark">#FF0A0A0A</color>
+    <color name="bounty_card">#FF111111</color>
+    <color name="bounty_border">#FF1E1E1E</color>
+    <color name="bounty_gray">#FF888888</color>
+    <color name="bounty_surface">#FF151515</color>
+    <color name="critical_red">#FFFF2D55</color>
+    <color name="high_orange">#FFFF6B00</color>
+    <color name="medium_yellow">#FFFFAA00</color>
+    <color name="low_green">#FF34C759</color>
+    <color name="info_blue">#FF007AFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

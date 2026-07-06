@@ -1,0 +1,341 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.bountyai"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission
+13-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:7:5-8:38
+14        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+14-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:7:22-78
+15        android:maxSdkVersion="28" />
+15-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:8:9-35
+16    <uses-permission android:name="android.permission.NFC" />
+16-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:9:5-62
+16-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:9:22-59
+17
+18    <uses-feature
+18-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:11:5-13:36
+19        android:name="android.hardware.nfc"
+19-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:12:9-44
+20        android:required="false" />
+20-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:13:9-33
+21
+22    <queries>
+22-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:15:5-44:15
+23        <intent>
+23-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:16:9-22:18
+24            <action android:name="android.intent.action.VIEW" />
+24-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:13-65
+24-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:21-62
+25
+26            <data
+26-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:19:13-21:38
+27                android:mimeType="*/*"
+27-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:20:17-39
+28                android:scheme="*" />
+28-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:21:17-35
+29        </intent>
+30        <intent>
+30-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:23:9-32:18
+31            <action android:name="android.intent.action.VIEW" />
+31-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:13-65
+31-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:21-62
+32
+33            <category android:name="android.intent.category.BROWSABLE" />
+33-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:26:13-74
+33-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:26:23-71
+34
+35            <data
+35-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:19:13-21:38
+36                android:host="pay"
+37                android:mimeType="*/*"
+37-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:20:17-39
+38                android:scheme="upi" />
+38-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:21:17-35
+39        </intent>
+40        <intent>
+40-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:33:9-35:18
+41            <action android:name="android.intent.action.MAIN" />
+41-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:17-69
+41-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:25-66
+42        </intent>
+43        <intent>
+43-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:36:9-40:18
+44            <action android:name="android.intent.action.SEND" />
+44-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:37:13-65
+44-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:37:21-62
+45
+46            <data android:mimeType="*/*" />
+46-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:19:13-21:38
+46-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:20:17-39
+47        </intent>
+48        <intent>
+48-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:41:9-43:18
+49            <action android:name="rzp.device_token.share" />
+49-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:42:13-61
+49-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:42:21-58
+50        </intent>
+51    </queries>
+52
+53    <uses-feature
+53-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:26:5-28:35
+54        android:glEsVersion="0x00020000"
+54-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:27:9-41
+55        android:required="true" />
+55-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:28:9-32
+56
+57    <permission
+57-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+58        android:name="com.bountyai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+58-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+59        android:protectionLevel="signature" />
+59-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+60
+61    <uses-permission android:name="com.bountyai.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Normal permission, automatically granted on API 23+ -->
+61-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+61-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+62    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE" />
+62-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:10:5-81
+62-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:10:22-78
+63
+64    <application
+64-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:10:5-36:19
+65        android:name="com.bountyai.BountyAIApp"
+65-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:11:9-36
+66        android:allowBackup="true"
+66-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:12:9-35
+67        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+67-->[androidx.core:core:1.13.1] C:\Users\Asus\.gradle\caches\8.9\transforms\02930c9ce236398b01a43d34e7c8b5f1\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+68        android:debuggable="true"
+69        android:extractNativeLibs="false"
+70        android:icon="@drawable/ic_launcher"
+70-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:13:9-45
+71        android:label="BountyAI"
+71-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:14:9-33
+72        android:roundIcon="@drawable/ic_launcher"
+72-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:15:9-50
+73        android:theme="@style/Theme.BountyAI"
+73-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:16:9-46
+74        android:usesCleartextTraffic="true" >
+74-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:17:9-44
+75        <activity
+75-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:19:9-27:20
+76            android:name="com.bountyai.MainActivity"
+76-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:20:13-41
+77            android:exported="true"
+77-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:21:13-36
+78            android:windowSoftInputMode="adjustResize" >
+78-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:22:13-55
+79            <intent-filter>
+79-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:23:13-26:29
+80                <action android:name="android.intent.action.MAIN" />
+80-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:17-69
+80-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:25-66
+81
+82                <category android:name="android.intent.category.LAUNCHER" />
+82-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:25:17-77
+82-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:25:27-74
+83            </intent-filter>
+84        </activity>
+85
+86        <!-- Razorpay -->
+87        <activity
+87-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:30:9-34:45
+88            android:name="com.razorpay.CheckoutActivity"
+88-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:31:13-57
+89            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+89-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:49:13-83
+90            android:exported="false"
+90-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:32:13-37
+91            android:theme="@style/Theme.BountyAI" >
+91-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:33:13-50
+92            <intent-filter>
+92-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:52:13-54:29
+93                <action android:name="android.intent.action.MAIN" />
+93-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:17-69
+93-->C:\Users\Asus\Desktop\bug bounty\app\src\main\AndroidManifest.xml:24:25-66
+94            </intent-filter>
+95        </activity>
+96
+97        <provider
+97-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:57:9-68:20
+98            android:name="androidx.startup.InitializationProvider"
+98-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:58:13-67
+99            android:authorities="com.bountyai.androidx-startup"
+99-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:59:13-68
+100            android:exported="false" >
+100-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:60:13-37
+101            <meta-data
+101-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:62:13-64:52
+102                android:name="com.razorpay.RazorpayInitializer"
+102-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:63:17-64
+103                android:value="androidx.startup" />
+103-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:64:17-49
+104            <meta-data
+104-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:65:13-67:52
+105                android:name="com.razorpay.CoreInitializer"
+105-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:66:17-60
+106                android:value="androidx.startup" />
+106-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:67:17-49
+107            <meta-data
+107-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\420d53765a9687d00739c98e6963e60e\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+108                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+108-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\420d53765a9687d00739c98e6963e60e\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+109                android:value="androidx.startup" />
+109-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\420d53765a9687d00739c98e6963e60e\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+110            <meta-data
+110-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\Asus\.gradle\caches\8.9\transforms\5a86fae259517bb93dc77b447e533bf8\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+111-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\Asus\.gradle\caches\8.9\transforms\5a86fae259517bb93dc77b447e533bf8\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+112                android:value="androidx.startup" />
+112-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\Asus\.gradle\caches\8.9\transforms\5a86fae259517bb93dc77b447e533bf8\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+113            <meta-data
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+114                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+115                android:value="androidx.startup" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+116        </provider>
+117
+118        <activity
+118-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:70:9-73:75
+119            android:name="com.razorpay.MagicXActivity"
+119-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:71:13-55
+120            android:exported="false"
+120-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:72:13-37
+121            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+121-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:73:13-72
+122        <activity
+122-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:23:9-27:75
+123            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+123-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:24:13-93
+124            android:excludeFromRecents="true"
+124-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:25:13-46
+125            android:exported="false"
+125-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:26:13-37
+126            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+126-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:27:13-72
+127        <!--
+128            Service handling Google Sign-In user revocation. For apps that do not integrate with
+129            Google Sign-In, this service will never be started.
+130        -->
+131        <service
+131-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:33:9-37:51
+132            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+132-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:34:13-89
+133            android:exported="true"
+133-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:35:13-36
+134            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+134-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:36:13-107
+135            android:visibleToInstantApps="true" /> <!-- Needs to be explicitly declared on P+ -->
+135-->[com.google.android.gms:play-services-auth:21.1.0] C:\Users\Asus\.gradle\caches\8.9\transforms\26d97d3d9cfcd030e6a4973c0eab968e\transformed\play-services-auth-21.1.0\AndroidManifest.xml:37:13-48
+136        <uses-library
+136-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:33:9-35:40
+137            android:name="org.apache.http.legacy"
+137-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:34:13-50
+138            android:required="false" />
+138-->[com.google.android.gms:play-services-maps:17.0.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ae8b49537a9132790739e917dc6a34dc\transformed\play-services-maps-17.0.0\AndroidManifest.xml:35:13-37
+139
+140        <activity
+140-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\db133356216ad2783a29300f0414ab01\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+141            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+141-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\db133356216ad2783a29300f0414ab01\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+142            android:exported="false"
+142-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\db133356216ad2783a29300f0414ab01\transformed\play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+143            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+143-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\db133356216ad2783a29300f0414ab01\transformed\play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+144
+145        <meta-data
+145-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ee6ceb02514dff164eb5d401b601f583\transformed\play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+146            android:name="com.google.android.gms.version"
+146-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ee6ceb02514dff164eb5d401b601f583\transformed\play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+147            android:value="@integer/google_play_services_version" />
+147-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\Asus\.gradle\caches\8.9\transforms\ee6ceb02514dff164eb5d401b601f583\transformed\play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+148
+149        <activity
+149-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\Asus\.gradle\caches\8.9\transforms\07d1183091d634aa19166322ce68d281\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+150            android:name="androidx.compose.ui.tooling.PreviewActivity"
+150-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\Asus\.gradle\caches\8.9\transforms\07d1183091d634aa19166322ce68d281\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+151            android:exported="true" />
+151-->[androidx.compose.ui:ui-tooling-android:1.7.4] C:\Users\Asus\.gradle\caches\8.9\transforms\07d1183091d634aa19166322ce68d281\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+152
+153        <receiver
+153-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+154            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+154-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+155            android:directBootAware="false"
+155-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+156            android:enabled="true"
+156-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+157            android:exported="true"
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+158            android:permission="android.permission.DUMP" >
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+159            <intent-filter>
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+160                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+160-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+161            </intent-filter>
+162            <intent-filter>
+162-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+163                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+163-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+164            </intent-filter>
+165            <intent-filter>
+165-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+166                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+166-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+167            </intent-filter>
+168            <intent-filter>
+168-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+169                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Asus\.gradle\caches\8.9\transforms\71343aebf06862158f623f88db07ae12\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+170            </intent-filter>
+171        </receiver>
+172
+173        <activity
+173-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:13:9-27:20
+174            android:name="com.razorpay.DeeplinkActivity"
+174-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:14:13-57
+175            android:exported="true"
+175-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:15:13-36
+176            android:theme="@style/CheckoutTheme" >
+176-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:16:13-49
+177            <intent-filter>
+177-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:17:13-26:29
+178                <action android:name="android.intent.action.VIEW" />
+178-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:13-65
+178-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:17:21-62
+179
+180                <category android:name="android.intent.category.DEFAULT" />
+180-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:20:17-76
+180-->[com.razorpay:core:1.0.16] C:\Users\Asus\.gradle\caches\8.9\transforms\70032087475eaeab3adba69b91c4d2d1\transformed\core-1.0.16\AndroidManifest.xml:20:27-73
+181                <category android:name="android.intent.category.BROWSABLE" />
+181-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:26:13-74
+181-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:26:23-71
+182
+183                <data
+183-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:19:13-21:38
+184                    android:host="com.bountyai"
+185                    android:scheme="razorpay" />
+185-->[com.razorpay:standard-core:1.7.15] C:\Users\Asus\.gradle\caches\8.9\transforms\8bf3d2d3fd67eec7c593ca0fdf1d9723\transformed\standard-core-1.7.15\AndroidManifest.xml:21:17-35
+186            </intent-filter>
+187        </activity>
+188    </application>
+189
+190</manifest>
